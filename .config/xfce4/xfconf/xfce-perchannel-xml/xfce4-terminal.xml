@@ -1,0 +1,11 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-terminal" version="1.0">
+  <property name="font-name" type="string" value="JetBrainsMono Nerd Font Thin 11"/>
+  <property name="misc-menubar-default" type="bool" value="false"/>
+  <property name="misc-show-unsafe-paste-dialog" type="bool" value="false"/>
+  <property name="color-foreground" type="string" value="#ffff7b7b0000"/>
+  <property name="color-background" type="string" value="#090909090b0b"/>
+  <property name="tab-activity-color" type="string" value="#e6e600001212"/>
+  <property name="misc-default-geometry" type="string" value="125x26"/>
+</channel>

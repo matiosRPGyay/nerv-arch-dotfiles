@@ -1,0 +1,67 @@
+configuration {
+    display-drun: "MAGI >";
+}
+
+* {
+    bg: #09090b;
+    bgalt: #141418;
+    fg: #ff7b00;
+    fgbright: #ffb347;
+    alert: #e60012;
+    background-color: @bg;
+    text-color: @fg;
+    font: "JetBrainsMono Nerd Font 11";
+}
+
+window {
+    width: 520px;
+    border: 2px;
+    border-color: @alert;
+    padding: 14px;
+}
+
+mainbox {
+    children: [ inputbar, listview ];
+    spacing: 12px;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    border: 1px;
+    border-color: @fg;
+    padding: 8px;
+    background-color: @bgalt;
+}
+
+prompt {
+    text-color: @alert;
+    background-color: @bgalt;
+    padding: 0 10px 0 0;
+}
+
+entry {
+    text-color: @fgbright;
+    background-color: @bgalt;
+    placeholder: "EXECUTE COMMAND...";
+    placeholder-color: #663300;
+}
+
+listview {
+    lines: 8;
+    columns: 1;
+    scrollbar: false;
+}
+
+element {
+    padding: 6px 8px;
+}
+
+element selected {
+    background-color: @alert;
+    text-color: @bg;
+}
+
+element-text selected {
+    background-color: @alert;
+    text-color: @bg;
+}

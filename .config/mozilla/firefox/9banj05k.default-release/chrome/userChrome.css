@@ -1,0 +1,61 @@
+:root {
+    --nerv-bg: #09090b;
+    --nerv-bg-alt: #141418;
+    --nerv-amber: #ff7b00;
+    --nerv-amber-bright: #ffb347;
+    --nerv-red: #e60012;
+    --tab-border-radius: 0px !important;
+}
+
+/* Sharp corners everywhere */
+* {
+    border-radius: 0px !important;
+    font-family: "JetBrainsMono Nerd Font", monospace !important;
+}
+
+/* Main toolbar & tab strip background */
+#navigator-toolbox,
+#TabsToolbar,
+#nav-bar,
+#PersonalToolbar {
+    background-color: var(--nerv-bg) !important;
+    color: var(--nerv-amber) !important;
+    border-color: var(--nerv-red) !important;
+}
+
+#nav-bar {
+    border-bottom: 1px solid var(--nerv-red) !important;
+}
+
+/* Tabs */
+.tabbrowser-tab {
+    color: var(--nerv-amber) !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-background {
+    background-color: var(--nerv-bg-alt) !important;
+    border-top: 2px solid var(--nerv-red) !important;
+    border-left: 1px solid var(--nerv-amber) !important;
+    border-right: 1px solid var(--nerv-amber) !important;
+}
+
+.tabbrowser-tab[selected="true"] .tab-label {
+    color: var(--nerv-amber-bright) !important;
+    font-weight: bold !important;
+}
+
+/* URL / Address bar */
+#urlbar-background {
+    background-color: var(--nerv-bg-alt) !important;
+    border: 1px solid var(--nerv-amber) !important;
+}
+
+#urlbar-input {
+    color: var(--nerv-amber-bright) !important;
+}
+
+/* Toolbar icons */
+toolbarbutton {
+    color: var(--nerv-amber) !important;
+    fill: var(--nerv-amber) !important;
+}

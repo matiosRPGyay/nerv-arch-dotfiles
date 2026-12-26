@@ -1,0 +1,32 @@
+{
+  "$schema": "https://github.com",
+  "logo": {
+    "source": "~/.config/fastfetch/nerv.txt",
+    "type": "file",
+    "color": {
+      "1": "red"
+    }
+  },
+  "display": {
+    "separator": " // ",
+    "color": {
+      "keys": "yellow",
+      "title": "red"
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "wm",
+    "terminal",
+    "cpu",
+    "gpu",
+    "memory",
+    "disk"
+  ]
+}
