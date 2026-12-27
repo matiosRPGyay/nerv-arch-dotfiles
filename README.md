@@ -8,7 +8,7 @@ An Evangelion NERV / MAGI terminal-inspired Arch Linux desktop environment built
 ## System & Theme Stack
 * **OS:** Arch Linux (Legacy BIOS / MBR)
 * **DE / WM:** XFCE4 + Xfwm4
-* **Compositor:** Picom (`glx` backend, sharp 0px corners, inactive window dimming)
+* **Compositor:** Xfwm4 built-in compositor (lightweight transparency, zero lag)
 * **HUD / Widgets:** Conky (3-panel MAGI system, network, and neural sync telemetry)
 * **Launcher:** Rofi (custom black/amber/red theme)
 * **Terminal & Fetch:** XFCE Terminal + Fastfetch (custom NERV ASCII art)
