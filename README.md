@@ -1,5 +1,8 @@
 # NERV // MAGI-01 — Arch Linux XFCE Rice
 
+
+![NERV MAGI Arch Linux Desktop](.config/screenshots/desktop.png)
+
 An Evangelion NERV / MAGI terminal-inspired Arch Linux desktop environment built for lightweight performance on legacy BIOS hardware.
 
 ## System & Theme Stack
